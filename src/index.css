@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Nexus Quantum Palette */
+  --color-primary: #6366F1;
+  --color-primary-glow: #4F46E5;
+  --color-secondary: #0EA5E9;
+  --color-accent: #EC4899;
+  
+  --color-surface: #030304;
+  --color-surface-soft: #09090B;
+  --color-surface-variant: #141417;
+  
+  --color-on-surface: #F8FAFC;
+  --color-on-surface-variant: #64748B;
+  
+  --color-error: #F43F5E;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 32px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased overflow-hidden selection:bg-primary/30;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-surface-variant/40 backdrop-blur-2xl border border-white/5 shadow-2xl;
+  }
+  
+  .nexus-text-gradient {
+    @apply bg-gradient-to-br from-white via-white to-white/40 bg-clip-text text-transparent;
+  }
+
+  .android-transition {
+    @apply transition-all duration-500 ease-in-out;
+  }
+
+  .btn-quantum {
+    @apply relative overflow-hidden transition-all duration-300 active:scale-95 hover:shadow-[0_0_20px_rgba(99,102,241,0.4)];
+  }
+}
+
+/* Custom Scrollbars - Extra thin and elegant */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.2);
+}
+
+.cm-editor {
+  height: 100%;
+  font-size: 14px;
+}
+
+.cm-scroller {
+  font-family: var(--font-mono);
+}

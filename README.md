@@ -1,11 +1,40 @@
-<div align="center">
+# JSON Nexus Pro 🚀
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+The most advanced, professional-grade JSON editor for Android (PWA/Native Ready).
 
-  <h1>Built with AI Studio</h2>
+## ✨ Features
+- **Advanced Editor**: Powered by CodeMirror 6 with full syntax highlighting.
+- **Tree View**: Interactive recursive structure explorer with intelligent type detection.
+- **Material You Design**: Beautiful Android-native look with dynamic colors and fluid animations.
+- **Arabic RTL Support**: Fully optimized for Arabic speakers with right-to-left layout.
+- **Smart Tools**: Beautify, Minify, and Convert JSON to YAML instantly.
+- **File Management**: Create, delete, and manage multiple JSON files with auto-save.
+- **Android Integration**: Native manifest with High-Priority Intent Filters for `.json`, `.geojson`, and `.jsonc`.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🛠 Tech Stack
+- **Frontend**: React 19, TypeScript, Tailwind CSS 4
+- **State**: Zustand (with Persistence)
+- **Editor**: CodeMirror 6
+- **Animations**: Framer Motion (motion)
+- **Icons**: Lucide React
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 📱 Native Deployment
+This project is architected to be wrapped as a native Android app using Capacitor or Cordova.
+1. The `android/` directory contains the production-ready `AndroidManifest.xml`.
+2. Configure `capacitor.config.ts` to point to the web build output.
+3. Use the Intent Filters defined in the manifest to handle system-wide file opening.
 
-</div>
+## 🚀 Getting Started
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+---
+*Developed with ❤️ for JSON Masters.*
